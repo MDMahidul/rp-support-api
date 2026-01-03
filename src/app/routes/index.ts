@@ -1,12 +1,11 @@
-import { Router } from "express";
+import { Router } from 'express';
+import { CitiesRouter } from '../modules/Cities/cities.route';
 
 const router = Router();
 
-const modelsRoutes=[
+const modelsRoutes = [{ path: '/cities', route: CitiesRouter }];
 
-];
-
-modelsRoutes.forEach((route) => {
+modelsRoutes.forEach(route => {
   router.use(route.path, route.route);
 });
 
